@@ -1,0 +1,1 @@
+# PATHFINDER AI - MCP Package
